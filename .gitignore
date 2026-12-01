@@ -11,3 +11,8 @@ wheels/
 
 # Secrets
 .env
+
+# Personal voice clones and recordings
+voices/*.wav
+voices/*.mp3
+voices/*.safetensors
